@@ -22,23 +22,25 @@ flowchart LR
   B -.-> A
 ```
 
-## 📣 Dernière release — 0.10.0
+## 📣 Dernière release — 0.12.0
 
-**La météo des données est arrivée.** La vitrine distingue désormais les informations relues, celles à revoir et celles sans date. Les preuves `documented`, `tested` et `verified` ne se confondent plus, et le miroir de secours s’affiche clairement quand l’API fait une sieste.
+**Trouvez le bon port d’escale.** Les destinations arrivent en premier, la recherche est visible dès le premier écran mobile et le comparateur devient des cartes lisibles sans défilement horizontal. Le catalogue se filtre désormais par plateforme, licence et mode d’hébergement, avec des URLs à partager.
 
-- 🏷️ [Release 0.10.0 sur Framagit](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.10.0)
-- 📣 [Annonce](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.10.0-marketing.md)
-- ⚙️ [Note technique](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.10.0-tech.md)
-- 🧭 [Voir la fraîcheur du catalogue](https://desarrimage.prigent.tech/fraicheur)
+Cette release documente aussi le pilote réel **Microsoft Teams → Framatalk** et le partage public avec **Twake Drive**, en distinguant toujours documentation, test et validation indépendante.
+
+- 🏷️ [Release 0.12.0 sur Framagit](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.12.0)
+- 📣 [Annonce](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-marketing.md)
+- ⚙️ [Note technique](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-tech.md)
+- 🧭 [Explorer le catalogue et ses filtres](https://desarrimage.prigent.tech/catalogue)
 
 ## 🗃️ Résumé des releases
 
 | Version | Cap de la release | Liens |
 | --- | --- | --- |
+| **0.12.0** | Filtres plateformes/licences/hébergement, parcours UI/UX, Teams → Framatalk et Twake | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.12.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-marketing.md) |
+| **0.11.0** | Huit alternatives à WeTransfer, couverture du catalogue et contributions guidées | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.11.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.11.0-marketing.md) |
 | **0.10.0** | Fraîcheur des données, preuves clarifiées, contributions guidées et 29 tests | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.10.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.10.0-marketing.md) |
 | **0.9.0** | Vite 8, premiers tests Vitest, Oxlint et couverture CI | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.9.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.9.0-marketing.md) |
-| **0.8.0** | Inventaire public, preuves de migration, backlog et KPI | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.8.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.8.0-marketing.md) |
-| **0.7.0** | Migration réelle vers Framagit et forges secondaires en relais | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.7.0) · [Preuve](https://desarrimage.prigent.tech/produit/github) |
 
 [Consulter toutes les releases Framagit](https://framagit.org/SuperT0f/desarrimage/-/releases) · [Changelog complet](https://framagit.org/SuperT0f/desarrimage/-/blob/main/CHANGELOG.md)
 
