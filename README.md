@@ -4,45 +4,53 @@
 
 ## 🧭 Source de vérité
 
-**https://framagit.org/SuperT0f/desarrimage**
+**https://framagit.org/desarrimage/desarrimage**
 
 ```bash
-git clone git@framagit.org:SuperT0f/desarrimage.git
+git clone git@framagit.org:desarrimage/desarrimage.git
 ```
 
-```mermaid
-flowchart LR
-  C["Contributeurs"] -->|"clones et merge requests"| F["Framagit<br/>source de vérité"]
-  F -->|"code, CI et tags"| R["Releases Framagit"]
-  F -.->|"README d’annonce"| H["GitHub<br/>relais"]
-  F -.->|"README d’annonce"| L["GitLab.com<br/>relais"]
-  F -.->|"README d’annonce"| B["Codeberg<br/>relais"]
-  H -.-> A["Anciens tags conservés"]
-  L -.-> A
-  B -.-> A
-```
+- [Site public](https://desarrimage.prigent.tech)
+- [Catalogue et filtres](https://desarrimage.prigent.tech/catalogue)
+- [Preuves de migration](https://desarrimage.prigent.tech/preuves)
+- [Toutes les releases Framagit](https://framagit.org/desarrimage/desarrimage/-/releases)
 
-## 📣 Dernière release — 0.12.0
+## 📣 Dernière release — Désarrimage 0.14.0
 
-**Trouvez le bon port d’escale.** Les destinations arrivent en premier, la recherche est visible dès le premier écran mobile et le comparateur devient des cartes lisibles sans défilement horizontal. Le catalogue se filtre désormais par plateforme, licence et mode d’hébergement, avec des URLs à partager.
+**Des fiches qui progressent avec vous.** La 0.14 permet d’indiquer « Cette fiche est utile » ou « Cette fiche est à améliorer » grâce à un lien de vérification à usage unique.
 
-Cette release documente aussi le pilote réel **Microsoft Teams → Framatalk** et le partage public avec **Twake Drive**, en distinguant toujours documentation, test et validation indépendante.
+Ces retours ne notent pas une marque, ne changent pas le classement et ne remplacent jamais une preuve de migration. L’adresse e-mail n’est pas conservée en clair : une empreinte HMAC permet de gérer le droit de vote, avec suppression possible du compte et de ses retours.
 
-- 🏷️ [Release 0.12.0 sur Framagit](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.12.0)
-- 📣 [Annonce](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-marketing.md)
-- ⚙️ [Note technique](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-tech.md)
-- 🧭 [Explorer le catalogue et ses filtres](https://desarrimage.prigent.tech/catalogue)
+- 🏷️ [Release 0.14.0](https://framagit.org/desarrimage/desarrimage/-/releases/v0.14.0)
+- 📣 [Annonce](https://framagit.org/desarrimage/desarrimage/-/blob/main/docs/releases/0.14.0-marketing.md)
+- ⚙️ [Note technique](https://framagit.org/desarrimage/desarrimage/-/blob/main/docs/releases/0.14.0-tech.md)
 
-## 🗃️ Résumé des releases
+## 🚀 Nouveau dans l’écosystème — CapSouverain 0.2.0
 
-| Version | Cap de la release | Liens |
-| --- | --- | --- |
-| **0.12.0** | Filtres plateformes/licences/hébergement, parcours UI/UX, Teams → Framatalk et Twake | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.12.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.12.0-marketing.md) |
-| **0.11.0** | Huit alternatives à WeTransfer, couverture du catalogue et contributions guidées | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.11.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.11.0-marketing.md) |
-| **0.10.0** | Fraîcheur des données, preuves clarifiées, contributions guidées et 29 tests | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.10.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.10.0-marketing.md) |
-| **0.9.0** | Vite 8, premiers tests Vitest, Oxlint et couverture CI | [Release](https://framagit.org/SuperT0f/desarrimage/-/releases/v0.9.0) · [Note](https://framagit.org/SuperT0f/desarrimage/-/blob/main/docs/releases/0.9.0-marketing.md) |
+**CapSouverain transforme les connaissances Désarrimage en plan de traversée multi-produits.** Son questionnaire anonyme propose des destinations FR/UE, une estimation en heures, euros et semaines, puis une sauvegarde locale sans compte.
 
-[Consulter toutes les releases Framagit](https://framagit.org/SuperT0f/desarrimage/-/releases) · [Changelog complet](https://framagit.org/SuperT0f/desarrimage/-/blob/main/CHANGELOG.md)
+- **[Tracer une traversée](https://capsouverain.prigent.tech)**
+- [Release CapSouverain 0.2.0](https://framagit.org/desarrimage/capsouverain/-/releases/v0.2.0)
+- [Code source CapSouverain](https://framagit.org/desarrimage/capsouverain)
+
+## ☁️ Sur le catalogue courant
+
+Depuis le tag 0.14, le catalogue continue d’évoluer : **79 produits, 55 migrations**, de nouveaux logos et captures, ainsi qu’un dossier **Hébergement & cloud souverain** distinguant IaaS, PaaS, origine, localisation et réversibilité.
+
+Ces ajouts appartiennent au catalogue courant et ne sont pas rétroactivement attribués à la release 0.14.
+
+- [Explorer le dossier hébergement & cloud](https://desarrimage.prigent.tech/hebergement-cloud)
+- [Consulter le dépôt canonique et son historique](https://framagit.org/desarrimage/desarrimage)
+
+## 🗃️ Releases récentes
+
+| Version | Cap de la release |
+| --- | --- |
+| **[0.14.0](https://framagit.org/desarrimage/desarrimage/-/releases/v0.14.0)** | Retours de fiches vérifiés par lien magique et confidentialité |
+| **[0.13.0](https://framagit.org/desarrimage/desarrimage/-/releases/v0.13.0)** | Recherche, galeries produits et expérience de navigation |
+| **[0.12.0](https://framagit.org/desarrimage/desarrimage/-/releases/v0.12.0)** | Filtres plateformes/licences/hébergement, Teams → Framatalk et Twake |
+
+[Changelog complet](https://framagit.org/desarrimage/desarrimage/-/blob/main/CHANGELOG.md)
 
 ## Ce dépôt est un relais
 
@@ -50,4 +58,4 @@ La branche `main` ne contient plus les sources : uniquement ce README. **Les nou
 
 Les anciens tags et l’historique Git sont conservés à titre d’archive. Ils permettent de consulter ou restaurer le code antérieur, mais ne représentent plus la version active du projet.
 
-Merci de ne pas ouvrir de contribution ici : [**rejoindre Désarrimage sur Framagit**](https://framagit.org/SuperT0f/desarrimage).
+Merci de ne pas ouvrir de contribution ici : [**rejoindre Désarrimage sur Framagit**](https://framagit.org/desarrimage/desarrimage).
